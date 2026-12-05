@@ -1,0 +1,6 @@
+Initial regression run: 26 tests, 1 failure.
+Test: test_duplicate_json_keys_rejected
+Observed: [{'actor': 'system'}] != [None]
+Root cause: json.loads accepted duplicate actor keys and kept the last value.
+Fix: reject duplicate keys via object_pairs_hook=unique_object.
+Final regression run: 26 tests, all passed (see test_results.txt).

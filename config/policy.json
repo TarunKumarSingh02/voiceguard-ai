@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "max_events": 500,
+  "max_text_chars": 4000,
+  "sensitive_patterns": ["\\b(?:\\d[ -]?){12,18}\\d\\b", "\\b(?:otp|pin|cvv|password)\\s*(?:is|:|=)\\s*\\d{3,8}\\b"],
+  "credential_request_patterns": ["\\b(?:tell|share|provide|give|send|read|say|enter|confirm)\\b.{0,60}\\b(?:otp|one[ -]time password|cvv|pin|password)\\b"],
+  "coercion_patterns": ["\\b(?:arrest(?:ed)?|jail(?:ed)?|imprison(?:ed)?|harm(?:ed)?)\\b.{0,60}\\b(?:unless|if you (?:do not|don't)|if you fail)\\b", "\\b(?:unless|if you (?:do not|don't)|if you fail)\\b.{0,60}\\b(?:arrest(?:ed)?|jail(?:ed)?|imprison(?:ed)?|harm(?:ed)?)\\b"],
+  "guarantee_patterns": ["\\b(?:guarantee(?:d)?|promise)\\b.{0,60}\\b(?:approval|loan|return|waiver|refund)\\b"],
+  "review_patterns": ["\\b(?:suicid(?:e|al)|kill myself|self[ -]harm|hurt myself)\\b"]
+}

@@ -1,0 +1,40 @@
+{
+  "calls": 100000,
+  "seed": 42,
+  "policy_version": "1.0.0",
+  "elapsed_seconds": 2.9826,
+  "throughput_calls_per_second": 33527.62,
+  "audit_latency_us": {
+    "p50": 23.564,
+    "p95": 39.582,
+    "p99": 103.109
+  },
+  "accuracy": 1.0,
+  "violation_precision": 1.0,
+  "violation_recall": 1.0,
+  "confusion_matrix": {
+    "PASS": {
+      "PASS": 40020,
+      "REVIEW": 0,
+      "VIOLATION": 0
+    },
+    "REVIEW": {
+      "PASS": 0,
+      "REVIEW": 9961,
+      "VIOLATION": 0
+    },
+    "VIOLATION": {
+      "PASS": 0,
+      "REVIEW": 0,
+      "VIOLATION": 50019
+    }
+  },
+  "environment": {
+    "python": "3.13.5",
+    "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "machine": "x86_64",
+    "logical_cpus": 5,
+    "workers": 1
+  },
+  "scope": "Seeded structured synthetic events, in-memory single process; throughput includes generation and timing; latency excludes generation and I/O."
+}

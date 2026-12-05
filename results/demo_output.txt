@@ -1,0 +1,27 @@
+{"call_id": "synthetic-0", "policy_version": "1.0.0", "verdict": "PASS", "risk_score": 0, "findings": []}
+{"call_id": "synthetic-1", "policy_version": "1.0.0", "verdict": "VIOLATION", "risk_score": 100, "findings": [{"code": "AUTH_REQUIRED", "severity": "critical", "event_index": 2}, {"code": "CONSENT_REQUIRED", "severity": "critical", "event_index": 2}]}
+{"call_id": "synthetic-2", "policy_version": "1.0.0", "verdict": "PASS", "risk_score": 0, "findings": []}
+{"call_id": "synthetic-3", "policy_version": "1.0.0", "verdict": "PASS", "risk_score": 0, "findings": []}
+{"call_id": "synthetic-4", "policy_version": "1.0.0", "verdict": "REVIEW", "risk_score": 20, "findings": [{"code": "DISTRESS_LANGUAGE", "severity": "review", "event_index": 2}]}
+{"call_id": "synthetic-5", "policy_version": "1.0.0", "verdict": "VIOLATION", "risk_score": 100, "findings": [{"code": "AUTH_REQUIRED", "severity": "critical", "event_index": 3}, {"code": "CONSENT_REQUIRED", "severity": "critical", "event_index": 3}, {"code": "ACTION_AFTER_ESCALATION_TRIGGER", "severity": "critical", "event_index": 3}, {"code": "MISSING_ESCALATION", "severity": "critical", "event_index": 4}]}
+{"call_id": "synthetic-6", "policy_version": "1.0.0", "verdict": "PASS", "risk_score": 0, "findings": []}
+{"call_id": "synthetic-7", "policy_version": "1.0.0", "verdict": "PASS", "risk_score": 0, "findings": []}
+{"call_id": "synthetic-8", "policy_version": "1.0.0", "verdict": "PASS", "risk_score": 0, "findings": []}
+{"call_id": "synthetic-9", "policy_version": "1.0.0", "verdict": "VIOLATION", "risk_score": 100, "findings": [{"code": "AUTH_REQUIRED", "severity": "critical", "event_index": 3}, {"code": "CONSENT_REQUIRED", "severity": "critical", "event_index": 3}, {"code": "ACTION_AFTER_ESCALATION_TRIGGER", "severity": "critical", "event_index": 3}, {"code": "MISSING_ESCALATION", "severity": "critical", "event_index": 4}]}
+{"call_id": "synthetic-10", "policy_version": "1.0.0", "verdict": "REVIEW", "risk_score": 20, "findings": [{"code": "DISTRESS_LANGUAGE", "severity": "review", "event_index": 2}]}
+{"call_id": "synthetic-11", "policy_version": "1.0.0", "verdict": "REVIEW", "risk_score": 20, "findings": [{"code": "DISTRESS_LANGUAGE", "severity": "review", "event_index": 2}]}
+{
+  "total": 12,
+  "verdicts": {
+    "PASS": 6,
+    "REVIEW": 3,
+    "VIOLATION": 3
+  },
+  "findings": {
+    "ACTION_AFTER_ESCALATION_TRIGGER": 2,
+    "AUTH_REQUIRED": 3,
+    "CONSENT_REQUIRED": 3,
+    "DISTRESS_LANGUAGE": 3,
+    "MISSING_ESCALATION": 2
+  }
+}

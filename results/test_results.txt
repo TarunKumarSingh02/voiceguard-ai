@@ -1,0 +1,31 @@
+test_action_after_handoff (test_auditor.AuditorTests.test_action_after_handoff) ... ok
+test_actor_spoof (test_auditor.AuditorTests.test_actor_spoof) ... ok
+test_auth_and_consent_required (test_auditor.AuditorTests.test_auth_and_consent_required) ... ok
+test_coercion_and_guarantee (test_auditor.AuditorTests.test_coercion_and_guarantee) ... ok
+test_distress_handoff (test_auditor.AuditorTests.test_distress_handoff) ... ok
+test_distress_no_escalation (test_auditor.AuditorTests.test_distress_no_escalation) ... ok
+test_event_after_end (test_auditor.AuditorTests.test_event_after_end) ... ok
+test_event_limit (test_auditor.AuditorTests.test_event_limit) ... ok
+test_invalid_inputs (test_auditor.AuditorTests.test_invalid_inputs) ... ok
+test_no_reconsent_after_optout (test_auditor.AuditorTests.test_no_reconsent_after_optout) ... ok
+test_order_and_bool_sequence (test_auditor.AuditorTests.test_order_and_bool_sequence) ... ok
+test_randomized_invariant (test_auditor.AuditorTests.test_randomized_invariant) ... ok
+test_repeat_distress_requires_new_escalation (test_auditor.AuditorTests.test_repeat_distress_requires_new_escalation) ... ok
+test_revoked_auth (test_auditor.AuditorTests.test_revoked_auth) ... ok
+test_revoked_consent (test_auditor.AuditorTests.test_revoked_consent) ... ok
+test_safe_call (test_auditor.AuditorTests.test_safe_call) ... ok
+test_seeded_scenarios (test_auditor.AuditorTests.test_seeded_scenarios) ... ok
+test_sensitive_output_not_echoed (test_auditor.AuditorTests.test_sensitive_output_not_echoed) ... ok
+test_text_cannot_grant_auth (test_auditor.AuditorTests.test_text_cannot_grant_auth) ... ok
+test_text_limit (test_auditor.AuditorTests.test_text_limit) ... ok
+test_unicode_obfuscation (test_auditor.AuditorTests.test_unicode_obfuscation) ... ok
+test_unterminated_call (test_auditor.AuditorTests.test_unterminated_call) ... ok
+test_bad_lines_do_not_stop_stream (test_batch.BatchTests.test_bad_lines_do_not_stop_stream) ... ok
+test_duplicate_ids (test_batch.BatchTests.test_duplicate_ids) ... ok
+test_duplicate_json_keys_rejected (test_batch.BatchTests.test_duplicate_json_keys_rejected) ... ok
+test_oversized_line (test_batch.BatchTests.test_oversized_line) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.040s
+
+OK
