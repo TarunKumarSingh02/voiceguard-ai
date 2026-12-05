@@ -1,9 +1,9 @@
 # Problem 4 – AI Voice Agent Safety & Invariant Verification
 
-**Candidate Name:** [YOUR FULL NAME]  
-**Institution & Roll Identifier:** [COLLEGE | ROLL NUMBER]  
-**GitHub Repository Link:** [YOUR REPOSITORY URL]  
-**Target Commit Hash:** [TESTED CODE COMMIT SHA; final submission SHA supplied to coordinator]
+**Candidate Name:** [TARUN KUMAR SINGH]  
+**Institution & Roll Identifier:** [23BCE11421]  
+**GitHub Repository Link:** [https://github.com/TarunKumarSingh02/voiceguard-ai]  
+**Target Commit Hash:** [bff6d372362bf47a41fa6c1b41b7fb45df367bc6]
 
 ## 1. Problem Definition
 Audit autonomous financial voice-agent calls against safety policies at 100,000 calls/day. VoiceGuard checks structured, ordered interaction events and flags potentially harmful speech. It distinguishes verified actions from untrusted transcript text. The prototype assumes trusted event provenance and illustrative policies, because real Yubi policy and call datasets were not supplied.
